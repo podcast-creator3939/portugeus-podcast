@@ -11,6 +11,18 @@
     <itunes:category text="Education"><itunes:category text="Language Learning"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Podcast Brasil — 22 de dezembro de 2026</title>
+      <description>Ana e Rafa falam de Audo Faleiro, anunciado por Lula como o novo chanceler no lugar de Mauro Vieira, da quarta vitória de Lucas Pinheiro Braathen no slalom gigante nesta temporada, em Alta Badia, e da exposição &quot;Preto Real&quot;, em São Luís, que retrata crianças do Cajueiro como a realeza de antigos reinos africanos. Expressão do dia: tirar o chapéu.
+
+Notas de estudo e roteiro completo: https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-12-22/</description>
+      <link>https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-12-22/</link>
+      <guid isPermaLink="false">podcast-brasil-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 11:00:00 +0000</pubDate>
+      <enclosure url="https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-12-22/episode.mp3" length="2505261" type="audio/mpeg"/>
+      <itunes:duration>313</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Podcast Brasil — 21 de dezembro de 2026</title>
       <description>Ana e Rafa falam do acordo para adiar o início do novo imposto sobre o consumo, a CBS, que ainda depende do Supremo, do verão que começa hoje sob o El Niño, com calor acima da média em quase todo o país, e do maior panetone do Brasil, com 79 quilos, em Várzea Paulista (SP). Expressão do dia: aos quarenta e cinco do segundo tempo.
 
@@ -356,18 +368,6 @@ Notas de estudo e roteiro completo: https://podcast-creator3939.github.io/portug
       <pubDate>Mon, 23 Nov 2026 11:00:00 +0000</pubDate>
       <enclosure url="https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-11-23/episode.mp3" length="2628525" type="audio/mpeg"/>
       <itunes:duration>328</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Podcast Brasil — 12 de novembro de 2026</title>
-      <description>Ana e Rafa falam do discurso do Lula na COP31, da primeira repatriação de restos mortais de pessoas escravizadas e dos incêndios em Alter do Chão. Expressão do dia: ficar de olho.
-
-Notas de estudo e roteiro completo: https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-11-12/</description>
-      <link>https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-11-12/</link>
-      <guid isPermaLink="false">podcast-brasil-2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 11:00:00 +0000</pubDate>
-      <enclosure url="https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-11-12/episode.mp3" length="2118381" type="audio/mpeg"/>
-      <itunes:duration>264</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
