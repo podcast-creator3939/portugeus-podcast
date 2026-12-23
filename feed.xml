@@ -11,6 +11,18 @@
     <itunes:category text="Education"><itunes:category text="Language Learning"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Podcast Brasil — 23 de dezembro de 2026</title>
+      <description>Ana e Rafa falam do boletim Focus, que subiu a previsão de inflação para 2027 e reduziu a de juros, do &quot;Baile do Menino Deus&quot;, um Natal sem neve e cheio de cultura nordestina no Marco Zero do Recife, e dos nomes de bebê mais registrados de 2026, com Helena no topo e Miguel de volta à liderança entre os meninos. Expressão do dia: dar nome aos bois.
+
+Notas de estudo e roteiro completo: https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-12-23/</description>
+      <link>https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-12-23/</link>
+      <guid isPermaLink="false">podcast-brasil-2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 11:00:00 +0000</pubDate>
+      <enclosure url="https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-12-23/episode.mp3" length="2573613" type="audio/mpeg"/>
+      <itunes:duration>321</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Podcast Brasil — 22 de dezembro de 2026</title>
       <description>Ana e Rafa falam de Audo Faleiro, anunciado por Lula como o novo chanceler no lugar de Mauro Vieira, da quarta vitória de Lucas Pinheiro Braathen no slalom gigante nesta temporada, em Alta Badia, e da exposição &quot;Preto Real&quot;, em São Luís, que retrata crianças do Cajueiro como a realeza de antigos reinos africanos. Expressão do dia: tirar o chapéu.
 
@@ -356,18 +368,6 @@ Notas de estudo e roteiro completo: https://podcast-creator3939.github.io/portug
       <pubDate>Tue, 24 Nov 2026 11:00:00 +0000</pubDate>
       <enclosure url="https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-11-24/episode.mp3" length="2523501" type="audio/mpeg"/>
       <itunes:duration>315</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Podcast Brasil — 23 de novembro de 2026</title>
-      <description>Ana e Rafa falam da votação do ajuste fiscal na Câmara, do filme &quot;Camisas Negras&quot; sobre o Vasco de 1923 e da calopsita Tikita, que viajou 672 km pra uma formatura. Expressão do dia: dar a volta por cima.
-
-Notas de estudo e roteiro completo: https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-11-23/</description>
-      <link>https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-11-23/</link>
-      <guid isPermaLink="false">podcast-brasil-2026-11-23</guid>
-      <pubDate>Mon, 23 Nov 2026 11:00:00 +0000</pubDate>
-      <enclosure url="https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-11-23/episode.mp3" length="2628525" type="audio/mpeg"/>
-      <itunes:duration>328</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
