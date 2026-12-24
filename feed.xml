@@ -11,6 +11,18 @@
     <itunes:category text="Education"><itunes:category text="Language Learning"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Podcast Brasil — 24 de dezembro de 2026</title>
+      <description>Ana e Rafa falam do Congresso, que deixou para 2027 o marco legal da inteligência artificial e o fim da reeleição, da ceia de Natal quase 11% mais cara, com a cebola como grande vilã, e da Casa do Papai Noel do mecânico Antônio Branco, com neve e tudo, no bairro da Pedreira, em Belém. Expressão do dia: empurrar com a barriga.
+
+Notas de estudo e roteiro completo: https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-12-24/</description>
+      <link>https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-12-24/</link>
+      <guid isPermaLink="false">podcast-brasil-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 11:00:00 +0000</pubDate>
+      <enclosure url="https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-12-24/episode.mp3" length="2650029" type="audio/mpeg"/>
+      <itunes:duration>331</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Podcast Brasil — 23 de dezembro de 2026</title>
       <description>Ana e Rafa falam do boletim Focus, que subiu a previsão de inflação para 2027 e reduziu a de juros, do &quot;Baile do Menino Deus&quot;, um Natal sem neve e cheio de cultura nordestina no Marco Zero do Recife, e dos nomes de bebê mais registrados de 2026, com Helena no topo e Miguel de volta à liderança entre os meninos. Expressão do dia: dar nome aos bois.
 
@@ -356,18 +368,6 @@ Notas de estudo e roteiro completo: https://podcast-creator3939.github.io/portug
       <pubDate>Wed, 25 Nov 2026 11:00:00 +0000</pubDate>
       <enclosure url="https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-11-25/episode.mp3" length="2668653" type="audio/mpeg"/>
       <itunes:duration>333</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Podcast Brasil — 24 de novembro de 2026</title>
-      <description>Ana e Rafa falam da aprovação do ajuste fiscal na Câmara, da Semana Nacional de Ciência e Tecnologia em Brasília, com o tema &quot;Ciência Delas&quot;, e dos vestidos de noiva feitos por detentos em Chapecó. Expressão do dia: botar a mão na massa.
-
-Notas de estudo e roteiro completo: https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-11-24/</description>
-      <link>https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-11-24/</link>
-      <guid isPermaLink="false">podcast-brasil-2026-11-24</guid>
-      <pubDate>Tue, 24 Nov 2026 11:00:00 +0000</pubDate>
-      <enclosure url="https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-11-24/episode.mp3" length="2523501" type="audio/mpeg"/>
-      <itunes:duration>315</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
