@@ -11,6 +11,18 @@
     <itunes:category text="Education"><itunes:category text="Language Learning"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Podcast Brasil — 27 de dezembro de 2026</title>
+      <description>Ana e Rafa falam da posse de Lula em 5 de janeiro, com um festival gratuito de 77 artistas na Esplanada, da onda de calor que deixou o Natal até 5°C acima da média, com quase 40°C no Rio, e do Jogo das Estrelas do Zico, que sai do Maracanã e acontece hoje no Pacaembu. Expressão do dia: suar a camisa.
+
+Notas de estudo e roteiro completo: https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-12-27/</description>
+      <link>https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-12-27/</link>
+      <guid isPermaLink="false">podcast-brasil-2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 11:00:00 +0000</pubDate>
+      <enclosure url="https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-12-27/episode.mp3" length="2584941" type="audio/mpeg"/>
+      <itunes:duration>323</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Podcast Brasil — 26 de dezembro de 2026</title>
       <description>Ana e Rafa falam do recorde de mais de 94 milhões de passageiros em voos domésticos em 2026, da Mega da Virada com prêmio estimado em mais de R$ 1 bilhão e do Réveillon de Copacabana com 2.027 drones e a estreia de Djavan. Expressão do dia: tirar a sorte grande.
 
@@ -356,18 +368,6 @@ Notas de estudo e roteiro completo: https://podcast-creator3939.github.io/portug
       <pubDate>Sat, 28 Nov 2026 11:00:00 +0000</pubDate>
       <enclosure url="https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-11-28/episode.mp3" length="2814573" type="audio/mpeg"/>
       <itunes:duration>351</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Podcast Brasil — 27 de novembro de 2026</title>
-      <description>Ana e Rafa falam do convite de Lula a Luiz Carlos Trabuco para o Ministério da Fazenda, da Black Friday com crescimento modesto nas vendas e da previsão de um verão mais quente e seco em Pernambuco. Expressão do dia: custar os olhos da cara.
-
-Notas de estudo e roteiro completo: https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-11-27/</description>
-      <link>https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-11-27/</link>
-      <guid isPermaLink="false">podcast-brasil-2026-11-27</guid>
-      <pubDate>Fri, 27 Nov 2026 11:00:00 +0000</pubDate>
-      <enclosure url="https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-11-27/episode.mp3" length="2708589" type="audio/mpeg"/>
-      <itunes:duration>338</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
