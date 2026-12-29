@@ -11,6 +11,18 @@
     <itunes:category text="Education"><itunes:category text="Language Learning"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Podcast Brasil — 29 de dezembro de 2026</title>
+      <description>Ana e Rafa falam da volta de Lula ao Fórum Econômico Mundial de Davos depois de quase 20 anos, do estudo que defende o reconhecimento da ciência indígena, com o exemplo dos solos dos Potiguara na Paraíba, e do projeto Códigos Negros, que busca artistas que usam inteligência artificial para desafiar estereótipos. Expressão do dia: ver com outros olhos.
+
+Notas de estudo e roteiro completo: https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-12-29/</description>
+      <link>https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-12-29/</link>
+      <guid isPermaLink="false">podcast-brasil-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 11:00:00 +0000</pubDate>
+      <enclosure url="https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-12-29/episode.mp3" length="2592237" type="audio/mpeg"/>
+      <itunes:duration>324</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Podcast Brasil — 28 de dezembro de 2026</title>
       <description>Ana e Rafa falam do novo salário mínimo de R$ 1.743, que passa a valer em 1º de janeiro, do Festival Virada Salvador, com cinco dias de shows gratuitos de Ivete Sangalo a Daniela Mercury, e do físico brasileiro Antônio José Roque da Silva, apontado pela revista Nature como um nome para acompanhar em 2027. Expressão do dia: fazer das tripas coração.
 
@@ -356,18 +368,6 @@ Notas de estudo e roteiro completo: https://podcast-creator3939.github.io/portug
       <pubDate>Mon, 30 Nov 2026 11:00:00 +0000</pubDate>
       <enclosure url="https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-11-30/episode.mp3" length="2842605" type="audio/mpeg"/>
       <itunes:duration>355</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Podcast Brasil — 29 de novembro de 2026</title>
-      <description>Ana e Rafa falam do décimo terceiro salário, que deve injetar R$ 399,1 bilhões na economia, do tetracampeonato do Palmeiras na Libertadores contra o Estudiantes e do Festival Unaé, no Crato (CE). Expressão do dia: lavar a alma.
-
-Notas de estudo e roteiro completo: https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-11-29/</description>
-      <link>https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-11-29/</link>
-      <guid isPermaLink="false">podcast-brasil-2026-11-29</guid>
-      <pubDate>Sun, 29 Nov 2026 11:00:00 +0000</pubDate>
-      <enclosure url="https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-11-29/episode.mp3" length="2773485" type="audio/mpeg"/>
-      <itunes:duration>346</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
