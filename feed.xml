@@ -11,6 +11,18 @@
     <itunes:category text="Education"><itunes:category text="Language Learning"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Podcast Brasil — 30 de dezembro de 2026</title>
+      <description>Ana e Rafa falam do que muda no Brasil em 1º de janeiro, com o início da reforma tributária, o novo limite do MEI e a licença-paternidade de 10 dias, da janela de transferências mais parada da história da Série A e da chuva de meteoros Quadrântidas, que abre 2027 com pico na madrugada de 3 para 4 de janeiro. Expressão do dia: mão de vaca.
+
+Notas de estudo e roteiro completo: https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-12-30/</description>
+      <link>https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-12-30/</link>
+      <guid isPermaLink="false">podcast-brasil-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 11:00:00 +0000</pubDate>
+      <enclosure url="https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-12-30/episode.mp3" length="2537325" type="audio/mpeg"/>
+      <itunes:duration>317</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Podcast Brasil — 29 de dezembro de 2026</title>
       <description>Ana e Rafa falam da volta de Lula ao Fórum Econômico Mundial de Davos depois de quase 20 anos, do estudo que defende o reconhecimento da ciência indígena, com o exemplo dos solos dos Potiguara na Paraíba, e do projeto Códigos Negros, que busca artistas que usam inteligência artificial para desafiar estereótipos. Expressão do dia: ver com outros olhos.
 
@@ -356,18 +368,6 @@ Notas de estudo e roteiro completo: https://podcast-creator3939.github.io/portug
       <pubDate>Tue, 01 Dec 2026 11:00:00 +0000</pubDate>
       <enclosure url="https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-12-01/episode.mp3" length="2793645" type="audio/mpeg"/>
       <itunes:duration>349</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Podcast Brasil — 30 de novembro de 2026</title>
-      <description>Ana e Rafa falam do ranking de liberdade econômica dos estados, liderado pelo Rio Grande do Sul, do avanço do peixe-leão invasor pelo litoral brasileiro e da morte do dublador Pádua Moreira, voz de Darth Vader e Zazu. Expressão do dia: osso duro de roer.
-
-Notas de estudo e roteiro completo: https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-11-30/</description>
-      <link>https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-11-30/</link>
-      <guid isPermaLink="false">podcast-brasil-2026-11-30</guid>
-      <pubDate>Mon, 30 Nov 2026 11:00:00 +0000</pubDate>
-      <enclosure url="https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-11-30/episode.mp3" length="2842605" type="audio/mpeg"/>
-      <itunes:duration>355</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
