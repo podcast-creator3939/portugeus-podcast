@@ -11,6 +11,18 @@
     <itunes:category text="Education"><itunes:category text="Language Learning"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Podcast Brasil — 31 de dezembro de 2026</title>
+      <description>Ana e Rafa fecham o ano com o desemprego de 5%, o menor desde 2012, e o balanço do Ibovespa e do dólar em 2026, a queima de fogos silenciosa de 11 minutos no Réveillon de Fortaleza e uma retrospectiva da música brasileira, com Criolo, Racionais e Valdal. Expressão do dia: virar a página.
+
+Notas de estudo e roteiro completo: https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-12-31/</description>
+      <link>https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-12-31/</link>
+      <guid isPermaLink="false">podcast-brasil-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 11:00:00 +0000</pubDate>
+      <enclosure url="https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-12-31/episode.mp3" length="2463405" type="audio/mpeg"/>
+      <itunes:duration>307</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Podcast Brasil — 30 de dezembro de 2026</title>
       <description>Ana e Rafa falam do que muda no Brasil em 1º de janeiro, com o início da reforma tributária, o novo limite do MEI e a licença-paternidade de 10 dias, da janela de transferências mais parada da história da Série A e da chuva de meteoros Quadrântidas, que abre 2027 com pico na madrugada de 3 para 4 de janeiro. Expressão do dia: mão de vaca.
 
@@ -356,18 +368,6 @@ Notas de estudo e roteiro completo: https://podcast-creator3939.github.io/portug
       <pubDate>Wed, 02 Dec 2026 11:00:00 +0000</pubDate>
       <enclosure url="https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-12-02/episode.mp3" length="2976045" type="audio/mpeg"/>
       <itunes:duration>371</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Podcast Brasil — 1º de dezembro de 2026</title>
-      <description>Ana e Rafa falam do Brasil subindo para a 83ª posição no ranking de desenvolvimento humano da ONU, do AlertAr, sistema da Fiocruz que prevê a fumaça das queimadas perto de aldeias indígenas, e dos enfeites de Natal que movimentam o comércio de Belém. Expressão do dia: entrar no clima.
-
-Notas de estudo e roteiro completo: https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-12-01/</description>
-      <link>https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-12-01/</link>
-      <guid isPermaLink="false">podcast-brasil-2026-12-01</guid>
-      <pubDate>Tue, 01 Dec 2026 11:00:00 +0000</pubDate>
-      <enclosure url="https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-12-01/episode.mp3" length="2793645" type="audio/mpeg"/>
-      <itunes:duration>349</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
