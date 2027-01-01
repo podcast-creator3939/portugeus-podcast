@@ -11,6 +11,18 @@
     <itunes:category text="Education"><itunes:category text="Language Learning"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Podcast Brasil — 1º de janeiro de 2027</title>
+      <description>Ana e Rafa abrem 2027 com os subsídios aos combustíveis que impediram o superávit do governo em 2026, os feriados de 2027, que terão menos folgas prolongadas, e o mapa do que cada estado mais pesquisou no Google, de Harry Styles a caldo de quenga. Expressão do dia: enforcar o dia.
+
+Notas de estudo e roteiro completo: https://podcast-creator3939.github.io/portugeus-podcast/episodes/2027-01-01/</description>
+      <link>https://podcast-creator3939.github.io/portugeus-podcast/episodes/2027-01-01/</link>
+      <guid isPermaLink="false">podcast-brasil-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 11:00:00 +0000</pubDate>
+      <enclosure url="https://podcast-creator3939.github.io/portugeus-podcast/episodes/2027-01-01/episode.mp3" length="2837229" type="audio/mpeg"/>
+      <itunes:duration>354</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Podcast Brasil — 31 de dezembro de 2026</title>
       <description>Ana e Rafa fecham o ano com o desemprego de 5%, o menor desde 2012, e o balanço do Ibovespa e do dólar em 2026, a queima de fogos silenciosa de 11 minutos no Réveillon de Fortaleza e uma retrospectiva da música brasileira, com Criolo, Racionais e Valdal. Expressão do dia: virar a página.
 
@@ -356,18 +368,6 @@ Notas de estudo e roteiro completo: https://podcast-creator3939.github.io/portug
       <pubDate>Thu, 03 Dec 2026 11:00:00 +0000</pubDate>
       <enclosure url="https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-12-03/episode.mp3" length="2589741" type="audio/mpeg"/>
       <itunes:duration>323</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Podcast Brasil — 2 de dezembro de 2026</title>
-      <description>Ana e Rafa falam da votação do projeto que regula a concorrência das big techs na Câmara, do Dia Nacional do Samba e da última rodada do Brasileirão, com o Flamengo campeão e cinco times lutando contra o rebaixamento. Expressão do dia: pisar na bola.
-
-Notas de estudo e roteiro completo: https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-12-02/</description>
-      <link>https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-12-02/</link>
-      <guid isPermaLink="false">podcast-brasil-2026-12-02</guid>
-      <pubDate>Wed, 02 Dec 2026 11:00:00 +0000</pubDate>
-      <enclosure url="https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-12-02/episode.mp3" length="2976045" type="audio/mpeg"/>
-      <itunes:duration>371</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
