@@ -11,6 +11,18 @@
     <itunes:category text="Education"><itunes:category text="Language Learning"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Podcast Brasil — 2 de janeiro de 2027</title>
+      <description>Ana e Rafa falam do novo ministério do quarto mandato de Lula, com 41 pastas e posse marcada para 5 de janeiro, da São Silvestre vencida pelos quenianos Samwel Mailu e Sheila Chepkirui, com Núbia de Oliveira no pódio pela terceira vez seguida, e da virada do Festival Virada Salvador, com contagem regressiva de Ivete Sangalo. Expressão do dia: correr atrás.
+
+Notas de estudo e roteiro completo: https://podcast-creator3939.github.io/portugeus-podcast/episodes/2027-01-02/</description>
+      <link>https://podcast-creator3939.github.io/portugeus-podcast/episodes/2027-01-02/</link>
+      <guid isPermaLink="false">podcast-brasil-2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 11:00:00 +0000</pubDate>
+      <enclosure url="https://podcast-creator3939.github.io/portugeus-podcast/episodes/2027-01-02/episode.mp3" length="2606637" type="audio/mpeg"/>
+      <itunes:duration>325</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Podcast Brasil — 1º de janeiro de 2027</title>
       <description>Ana e Rafa abrem 2027 com os subsídios aos combustíveis que impediram o superávit do governo em 2026, os feriados de 2027, que terão menos folgas prolongadas, e o mapa do que cada estado mais pesquisou no Google, de Harry Styles a caldo de quenga. Expressão do dia: enforcar o dia.
 
@@ -356,18 +368,6 @@ Notas de estudo e roteiro completo: https://podcast-creator3939.github.io/portug
       <pubDate>Fri, 04 Dec 2026 11:00:00 +0000</pubDate>
       <enclosure url="https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-12-04/episode.mp3" length="2655213" type="audio/mpeg"/>
       <itunes:duration>331</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Podcast Brasil — 3 de dezembro de 2026</title>
-      <description>Ana e Rafa falam da queda de 0,4% do PIB no terceiro trimestre, dos 450 mil ingressos vendidos no primeiro dia para a Copa do Mundo Feminina de 2027 e da Mostra Cine PCD, de cinema e acessibilidade, em Salvador. Expressão do dia: vender que nem água.
-
-Notas de estudo e roteiro completo: https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-12-03/</description>
-      <link>https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-12-03/</link>
-      <guid isPermaLink="false">podcast-brasil-2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 11:00:00 +0000</pubDate>
-      <enclosure url="https://podcast-creator3939.github.io/portugeus-podcast/episodes/2026-12-03/episode.mp3" length="2589741" type="audio/mpeg"/>
-      <itunes:duration>323</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
